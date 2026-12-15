@@ -1,125 +1,96 @@
-<h1 align="center">Hi, I'm Alay Sharma</h1>
-<h3 align="center">Applied ML & Security Engineer · GeoAI & Detection Systems</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mrvenom17&label=Profile%20Views&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/github/followers/mrvenom17?label=Followers&style=social" />
-</p>
+# Hi, I'm Alay Sharma 👋
 
----
+**Backend Systems · Applied AI & Agentic Infrastructure · Security Engineering**
 
-## Overview
+Software Engineer in Bengaluru building deterministic AI pipelines, low-latency backends, and fault-tolerant systems.
 
-I’m a final-year Computer Science student focused on **applied ML systems for security and geospatial intelligence**.
+[![Portfolio](https://img.shields.io/badge/Portfolio-alaysharma.netlify.app-0e75b6?style=flat-square&logo=netlify&logoColor=white)](https://alaysharma.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alay--sh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/alay-sh)
+[![Email](https://img.shields.io/badge/Email-alaysharma17%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alaysharma17@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=mrvenom17&label=Views&color=1f2937&style=flat-square)
+![Followers](https://img.shields.io/github/followers/mrvenom17?label=Followers&style=flat-square&color=1f2937)
 
-My work centers on **decision pipelines**, not just models — reducing false positives, handling ambiguity, and designing systems that remain reliable under real-world constraints like latency, noise, and partial data.
-
-I build **research-grade prototypes** that are production-aware and measurable.
+</div>
 
 ---
 
-## What I Work On
+### About Me
 
-- Applied ML for **threat detection and anomaly identification**
-- **CVE automation and OSINT pipelines** using agent-based workflows
-- **GeoAI systems** combining remote sensing and post-prediction verification
-- Backend systems for **low-latency, async decisioning**
+I’m a **Software Engineer** (B.Tech CS — Cyber Security & Digital Forensics) focused on building **reliable backend systems, deterministic AI workflows, and security-first infrastructure**.
 
----
+My engineering approach centers on **predictable execution under real-world constraints** — preventing LLM hallucinations from corrupting business logic, handling asynchronous failure modes, and designing systems with verifiable provenance and test coverage.
 
-## Core Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,flask,pytorch,docker,linux,bash,git" />
-</p>
-
-**Also experienced with:**  
-AsyncIO · REST APIs · ELK stack · Vector databases · LLM integration (RAG, agents) · PostgreSQL
+- **Currently:** Software Engineer at **Capgemini** (Bengaluru), working on enterprise banking & Client Lifecycle Management (CLM) delivery
+- **Building:** Deterministic AI guardrails, multi-agent tool integrations, and low-latency data pipelines
+- **Interested in:** Distributed backends, AI/agent infrastructure, low-latency systems, and security engineering
 
 ---
 
-## Selected Projects
+### Tech Stack
 
-### 🔐 IntelPatch — Automated CVE Intelligence Pipeline  
-[github.com/mrvenom17/intel-patch](https://github.com/mrvenom17/intel-patch)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,ts,fastapi,react,postgres,redis,docker,linux,bash,git,pytorch&perline=6" alt="Tech Stack" />
+</div>
 
-Multi-agent system that ingests CVE data, correlates exploitability signals, and assists patch prioritization.
+<br />
 
-- Agent-based architecture (Python)
-- Offline-capable inference (local LLMs)
-- Designed to reduce alert fatigue and manual triage
-- Flask-based API with modular agents
-
----
-
-### 🌍 GeoRiskNavigator — GeoAI Crisis Risk Assessment
-[https://github.com/mrvenom17/GeoRisk-Navigator](https://github.com/mrvenom17/GeoRisk-Navigator)
-
-Threat-surge detection system using NLP and time-series analysis over OSINT feeds.
-
-- Early-warning detection via anomaly scoring
-- Focus on **signal validation**, not keyword noise
-- Built for research and prototyping use-cases
+| Layer | Tools & Technologies |
+| :--- | :--- |
+| **Backend & Systems** | Python, C++, FastAPI, `asyncio`, REST APIs, WebSockets, ZeroMQ, FlatBuffers, Shared Memory |
+| **AI & Data** | LLM Orchestration, Agentic Workflows, RAG, `pgvector`, PyTorch, Scikit-learn, XGBoost, QuestDB |
+| **Storage & Infra** | PostgreSQL, Supabase, Redis, Snowflake, Docker, Docker Compose, Linux, GitHub Actions |
+| **Frontend & Security** | React, TypeScript, Tailwind CSS, Flutter, Threat Modeling, Suricata, Cowrie, Audit Automation |
 
 ---
 
-### 📈 ML Systems (Exploratory)  
-[github.com/mrvenom17/Stock-Market-Prediction](https://github.com/mrvenom17/Stock-Market-Prediction)
+### Featured Engineering Projects
 
-Exploratory ML work using LSTM + technical indicators.  
-Included for ML fundamentals; **not a production trading system**.
+#### 🛡️ [Audit Lens](https://github.com/mrvenom17/AuditLens) — Deterministic PCI DSS v4.0.1 Audit Platform
+`Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `React` · `Docker` · `LLMs`
+- Architected a compliance evaluation engine using deterministic rules and evidence provenance, structurally preventing LLMs from fabricating or altering audit verdicts.
+- Built end-to-end evidence ingestion, OCR extraction, citation verification, auditor review, and automated reporting workflows.
+- Backed by **680+ automated tests**, including adversarial suites for prompt injection, conflicting documents, and integrity violations.
 
----
+#### ⚡ MSLE v2 — Real-Time Market Data & Execution Engine
+`C++` · `Python` · `ZeroMQ` · `FlatBuffers` · `Shared Memory` · `QuestDB` · `React`
+- Designed a multiprocess architecture decoupling C++ market-data ingestion from Python analytics via ZeroMQ, FlatBuffers, and shared memory IPC.
+- Implemented deterministic replay, fault injection, and recovery testing for dropped sequence IDs and malformed shared-memory reads.
+- Built a React operations cockpit and QuestDB time-series telemetry layer for real-time feed monitoring.
 
-## Domains of Focus
+#### 🏥 Anagha Health Connect — Multi-Tenant Hospital Operations Platform
+`FastAPI` · `React` · `Flutter` · `Supabase` · `Redis` · `Razorpay` · `Docker`
+- Engineered a multi-tenant platform unifying front-desk operations, appointments, and billing across web and mobile clients.
+- Implemented strict tenant isolation, RBAC, token blacklisting, Redis rate limiting, and authenticated, idempotent payment webhooks.
 
-| Area | Focus |
-|-----|------|
-| Applied ML | Anomaly detection · NLP · embeddings · ensemble systems |
-| Cybersecurity | CVE automation · OSINT · detection engineering |
-| GeoAI | Remote sensing · post-prediction verification · crisis mapping |
-| Systems | Async Python · APIs · modular pipelines · latency tradeoffs |
+#### 🌍 [GeoRiskNavigator](https://github.com/mrvenom17/GeoRisk-Navigator) — GeoAI Crisis & Disruption Detection
+`Python` · `NLP` · `Time-Series` · `Remote Sensing` · `OSINT`
+- Built an early-warning risk pipeline combining OSINT streams, anomaly scoring, and post-prediction spatial verification to filter out keyword noise.
 
----
-
-## Writing & Publications
-
-**Hack-Proof Yourself**  
-A practical cybersecurity guide focused on real-world threats, tooling, and mindset.  
-[View publication](https://aceadventurer4.gumroad.com/l/glhmn)
-
-**Adaptive IPS with Honeypot Feedback Loops**  
-_Status: Under review (ICETICS 2025)_  
-Focus: False-positive reduction via staged validation and dynamic honeypots  
-Artifacts: Architecture diagram · Evaluation notebook · Dataset notes
-
-**Real-Time Crisis Mapping using SAR + NLP**  
-_Status: Draft / Preprint_  
-Focus: Post-prediction verification in data-rich EO pipelines  
-Artifacts: Methodology draft · Ablation notes
+#### 🔐 [IntelPatch](https://github.com/mrvenom17/intel-patch) — Automated CVE Triage Pipeline
+`Python` · `Multi-Agent Systems` · `Local LLMs` · `OSINT`
+- Multi-agent vulnerability intelligence pipeline that correlates CVE feeds with exploitability signals for offline-capable patch prioritization.
 
 ---
 
-## What I’m Open To
+### Research & Writing
 
-- **Entry-level / junior roles** in:
-  - Security engineering
-  - Applied ML / detection engineering
-  - GeoAI / spatial analytics
-- Research-oriented internships or collaborations
-- Open-source security and ML systems
+- **AI-Driven Intrusion Prevention Study (Published Co-Author):** Achieved **97.79% accuracy** and **0.9955 AUC** across 939,133 network flows.
+- **Adaptive IPS with Honeypot Feedback Loops:** Staged false-positive reduction using dynamic honeypot validation.
+- **[Hack-Proof Yourself](https://aceadventurer4.gumroad.com/l/glhmn):** Practical guide covering real-world threat models, defensive tooling, and security hygiene.
 
 ---
 
-## Contact
+### Open To
 
-- Email: **alaysharma17@gmail.com**
-- LinkedIn: https://linkedin.com/in/alay-sh
-- Portfolio: https://alaysharma.netlify.app/
-- GitHub: https://github.com/mrvenom17
+- **Software Engineering roles** in **Backend Systems**, **AI / Agent Infrastructure**, **Security Engineering**, or **Low-Latency Systems**
+- **Open-source collaborations** around developer tooling, agent reliability, and security automation
 
 ---
 
-> Systems over slogans.  
-> Evidence over hype.  
-> Tradeoffs over dogma.
+<div align="center">
+
+*Systems over slogans. Evidence over hype. Tradeoffs over dogma.*
+
+</div>
